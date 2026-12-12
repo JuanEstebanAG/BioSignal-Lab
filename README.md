@@ -1,4 +1,4 @@
-# 💓 Bioseñales y Sistemas — ECG y EMG
+# 💓 BioSignal-Lab — Procesamiento de bioseñales ECG y EMG
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white) ![NeuroKit2](https://img.shields.io/badge/NeuroKit2-6A5ACD?style=flat&logo=python&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
 
